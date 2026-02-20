@@ -97,11 +97,3 @@ cp -v ./xml/*.xml /path/to/extracted/dataset/annotations-xml/
 After this step, the dataset will use the annotations needed for the class experiments (`tire` and `watertank`).
 
 ---
-
-## Repository structure
-
-* `get-mosquito-2.sh` — downloads dataset archives (`flight-*.tgz`)
-* `xml/` — CVAT XML annotations for `tire` and `watertank`
-
-```
-```
